@@ -17,6 +17,9 @@
 
 ### Requisitos no funcionales:
 1. La página deberá cargar antes de 2 segundos. 
+
 2. Un usuario no deberá gastar más de 10 minutos para que aprenda a usar la página web a la perfección. 
+
 3. Lo colores irán en consonancia a los de la empresa que nos contratan. 
+
 4. Las contraseñas serán encriptadas en la base de datos. 
