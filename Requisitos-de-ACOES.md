@@ -1,3 +1,4 @@
+# Requisitos
 ## Requisitos funcionales:
 
 - El sistema proporcionará un listado de los niños que pueden ser apadrinados junto a una descripción.
@@ -32,7 +33,7 @@
 
 - También es necesario que las ayudas lleven un registro. Deberemos tener un apartado donde podamos ver todo lo que recauda la organización y hacia donde se destina esa ayuda. 
 
-##Requisitos no funcionales:
+## Requisitos no funcionales:
 
 - La página deberá cargar antes de 2 segundos.
 
