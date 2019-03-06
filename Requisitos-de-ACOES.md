@@ -1,4 +1,4 @@
-# Requisitos
+# Requisitos de sistema
 ## Requisitos funcionales:
 
 - El sistema proporcionará un listado de los niños que pueden ser apadrinados junto a una descripción.
